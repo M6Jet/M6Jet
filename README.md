@@ -24,7 +24,7 @@
 
 > *"Build things that are secure by design, intelligent by default, and scalable by necessity."*
 
-I'm a **Computer Science & Cybersecurity student at Western Governors University** and a working technologist at the intersection of **Cloud Infrastructure**, **AI/ML Engineering**, and **Cybersecurity**. I joined **Unykorn/Troptions** as a **Lead Engineer** where I architected systems, produced technical white papers, and built proof-of-concept studies for emerging blockchain and digital asset infrastructure.
+I'm a **Computer Science at Western Governors University**** Mathematics student at Kennesaw State University ** and a working technologist at the intersection of **Cloud Infrastructure**, **AI/ML Engineering**, and **Cybersecurity**. I joined **Unykorn/Troptions** as a **Lead Engineer** where I architected systems, produced technical white papers, and built proof-of-concept studies for emerging blockchain and digital asset infrastructure.
 
 My work spans three core pillars:
 - ☁️ **Cloud Architecture** — AWS & Azure infrastructure, security engineering, and scalable pipelines
